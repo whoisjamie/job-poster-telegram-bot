@@ -1,0 +1,10 @@
+# Bot Framework (Updated for better Python 3.12+ support)
+aiogram==3.7.0
+
+# Database ORM and PostgreSQL Driver
+SQLAlchemy==2.0.30
+asyncpg==0.29.0
+greenlet==3.0.3
+
+# Environment Variable Management
+python-dotenv==1.0.1
